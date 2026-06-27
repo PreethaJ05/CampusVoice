@@ -121,32 +121,3 @@ ADMIN_DEPARTMENT=
 ADMIN_ROLL_NUMBER=
 ```
 
-> **Note:** Never commit your `.env` file or any sensitive credentials to GitHub.
-
----
-
-## 📌 Highlights
-
-* JWT-based Authentication
-* Role-Based Authorization
-* RESTful API Architecture
-* MongoDB Database Integration
-* Cloudinary Image Upload
-* Anonymous Complaint Reporting
-* Complaint Upvote System
-* Responsive User & Admin Dashboards
-
----
-
-## 🛠️ Future Enhancements
-
-* Email Notifications
-* Real-Time Notifications using Socket.io
-* Complaint Escalation System
-* PDF Report Generation
-* AI-Based Complaint Categorization
-
----
-
-## 📄 License
-
